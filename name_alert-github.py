@@ -1,4 +1,16 @@
 """Alerts you when your name is said in a meeting.
+# ============ BEFORE YOU RUN ============
+# 1. NAMES: replace "YourName" with your name and any nicknames,
+#    e.g. ["Alex", "Al"]
+# 2. DEVICE: leave "" to use your default speaker. To listen to Zoom
+#    only, install VB-CABLE, set Zoom's speaker to CABLE Input, turn on
+#    "Listen to this device" for CABLE Output, then set "CABLE Input" here.
+# Optional:
+# - IGNORE: words that cause false alarms, in lowercase
+# - THRESHOLD: lower = more alerts, higher = fewer
+# - NTFY_TOPIC: for phone alerts (don't share or upload your topic)
+# - SAVE_LOGS: True saves what's heard to a logs folder (don't share logs)
+# ========================================
 
 Install:  pip install vosk soundcard numpy
 Run:      python name_alert.py
